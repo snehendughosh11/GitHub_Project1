@@ -1,4 +1,4 @@
 print("Hello world")
-for i in range(10,5):
+for i in range(5,10):
     print(i)
-print("amazing session")
+print("good day")
